@@ -30,18 +30,18 @@ env:
       - RUNTIME
 
   - variable: SMTP_PASS
-    secret: smtp_pass
+    secret: kztz buym mgcv ngue
     availability:
       - RUNTIME
 
   - variable: GEMINI_API_KEY
-    secret: gemini_api_key
+    secret: AIzaSyAAxHspgGZtRjwP9RV9INgRiE3YDZcjSow
     availability:
       - BUILD
       - RUNTIME
 
   - variable: GOOGLE_GENAI_API_KEY
-    secret: gemini_api_key
+    secret: AIzaSyBfqg5sTcZpgiCYNzD-IXRYjtV30eHOJyQ
     availability:
       - BUILD
       - RUNTIME
